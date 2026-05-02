@@ -1,0 +1,26 @@
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+.ipython/
+
+# --- Environment and Dependencies ---
+# This ignores your .venv folder seen in your structure
+.venv/
+env/
+venv/
+ENV/
+
+# --- Configuration and Secrets ---
+# This is critical to keep your API keys private
+.env
+
+# --- Dependency Management (uv/Poetry) ---
+# Since you have a pyproject.toml and uv.lock, you might want to keep uv.lock
+# but some teams prefer to ignore it. Usually, keep it for apps.
+# .python-version
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
